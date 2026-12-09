@@ -1,0 +1,8 @@
+# Rust build artifacts
+/target/
+
+# Personal wallet keys & local blockchain data (NEVER commit!)
+.the-coin*/
+*.redb
+wallets.json
+*.json.tmp
