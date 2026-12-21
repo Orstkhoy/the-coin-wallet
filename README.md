@@ -2,6 +2,8 @@
 
 Dedicated personal non-custodial Desktop Wallet & Multi-Threaded Mainnet CPU Miner for **The Coin (`COIN`)**.
 
+- **Community Discord:** https://discord.gg/3jSa6EQeUm
+
 ## Security Guarantees
 - Strictly bound to `127.0.0.1` (never reachable from your LAN or the internet).
 - Every API request requires a fresh random 256-bit per-session `Authorization: Bearer` token (blocking CSRF / cross-site scripts).
